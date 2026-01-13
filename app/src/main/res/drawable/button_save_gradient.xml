@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Shiny 3D gradient from light to dark -->
+    <gradient
+        android:startColor="#4CAF50"
+        android:centerColor="#45A049"
+        android:endColor="#388E3C"
+        android:angle="90"
+        android:type="linear"/>
+
+    <!-- Rounded corners -->
+    <corners android:radius="12dp"/>
+
+    <!-- Subtle stroke/border -->
+    <stroke
+        android:width="2dp"
+        android:color="#2E7D32"/>
+
+    <!-- Inner shadow effect -->
+    <padding
+        android:left="16dp"
+        android:top="4dp"
+        android:right="16dp"
+        android:bottom="4dp"/>
+</shape>
